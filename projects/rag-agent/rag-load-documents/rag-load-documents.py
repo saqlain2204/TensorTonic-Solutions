@@ -14,7 +14,7 @@ def chunk_document(text, chunk_size, overlap):
             final_ans.append(" ".join(temp))
             temp = temp[chunk_size - overlap:]
 
-    if temp and (not final_ans or len(temp) > overlap):
+    if temp and (len(temp) > overlap):
         final_ans.append(" ".join(temp))
 
     return final_ans
