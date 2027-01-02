@@ -108,6 +108,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Word Count Dictionary](https://www.tensortonic.com/problems/word-count-dict?utm_source=github&utm_medium=community&utm_campaign=solutions) | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. |
 | [Xavier Initialization](https://www.tensortonic.com/problems/xavier-initialization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Scale raw weights into the Xavier uniform range using a bound derived from fan-in and fan-out. |
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
+| [Build Grounded Context](https://www.tensortonic.com/projects/rag-agent/rag-build-context?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Create Searchable Chunk Embeddings](https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Split Documents into Retrieval Chunks](https://www.tensortonic.com/projects/rag-agent/rag-load-documents?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Retrieve the Most Relevant Chunks](https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
